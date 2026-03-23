@@ -1,0 +1,36 @@
+# requirements.txt records the full set of dependencies for development
+# ---- SkillRL core ----
+accelerate
+codetiming
+datasets
+dill
+flash-attn
+hydra-core
+liger-kernel
+numpy
+pandas
+peft
+pyarrow>=19.0.0
+pybind11
+pylatexenc
+pre-commit
+ray[default]
+tensordict<=0.6.2
+torchdata
+transformers==4.57.3
+# vllm==0.8.4
+wandb
+packaging>=20.0
+uvicorn
+fastapi
+qwen-vl-utils[decord]
+
+# ---- ETAPP additional deps (versions that don't conflict with SkillRL) ----
+anthropic>=0.49.0
+openai>=1.65.1
+pyserini==0.22.1
+rank_bm25==0.2.2
+requests>=2.32.3
+sentence-transformers>=2.2.2
+termcolor>=2.5.0
+tqdm>=4.66.4
